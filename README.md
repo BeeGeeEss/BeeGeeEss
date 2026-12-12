@@ -1,14 +1,14 @@
 # 🖤 Welcome 🖤
 
-## My name is Bee 🐝
+## My name is Brando
 
 ---
 
 *She | Her*
 
-- 👩‍🎓 I'm studying a Diploma of Web Development
-- 💻 I'm working as a Digital Project Manager
-- 📚 I have a background in Psychology, Social Work and Counselling which makes the user experience important to me
+I have a background in Psychology, Social Work, Counselling and Web Development.
+
+Worked as a Digital Project Manager for a team working on a CRM system.
 
 ## 🧠 Web Development Skills
 
@@ -24,9 +24,11 @@
 ### 🚀 Deployment & Hosting
 
 - GitHub Pages
+- GitHub Actions
 - Netlify deployments
 - Render web service deployments
 - Neon database hosting
+- Google Cloud Run
 
 ### 🗄️ Databases
 
